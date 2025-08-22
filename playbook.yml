@@ -1,0 +1,9 @@
+---
+- name: this is first playbook
+  hosts: localhost
+  tasks:
+    - name: task1 installing the package.
+      yum:
+        name: httpd
+        state: latest
+        
